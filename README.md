@@ -2,8 +2,8 @@
 
 A full-stack developer networking app — think mini LinkedIn for engineers. Built for the Abbey Mortgage Bank FullStack Engineer Challenge.
 
-**Live Demo:** _[add your deployed URL here]_
-**Demo Video:** _[add your Loom/YouTube link here]_
+**GitHub Repo:** https://github.com/emmycode7458/devconnect
+**Demo Video:** _[paste your video link here]_
 
 ---
 
@@ -56,7 +56,7 @@ npm run dev
 ```bash
 cd frontend
 npm install
-# Vite proxy forwards /api → localhost:4000, so no extra config needed
+# Vite proxy forwards /api → localhost:4000, no extra config needed
 npm run dev
 # App at http://localhost:5173
 ```
@@ -65,10 +65,9 @@ npm run dev
 
 ```bash
 cd mobile
-npm install
-# Set your API URL in app.json or create .env with EXPO_PUBLIC_API_URL
-# For Android emulator, use: http://10.0.2.2:4000/api
-# For iOS simulator, use:    http://localhost:4000/api
+npm install --legacy-peer-deps
+# For Android emulator: http://10.0.2.2:4000/api
+# For iOS simulator:    http://localhost:4000/api
 npx expo start
 ```
 
@@ -142,12 +141,17 @@ JWT_REFRESH_EXPIRES_IN=7d
 FRONTEND_URL=http://localhost:5173
 ```
 
-### Frontend `.env` (optional — Vite proxy handles local dev)
-```env
-VITE_API_URL=https://your-deployed-api.com/api
-```
-
 ### Mobile `.env`
 ```env
 EXPO_PUBLIC_API_URL=http://10.0.2.2:4000/api
 ```
+
+---
+
+## Health Check
+
+Once the backend is running, verify it's working:
+```
+GET http://localhost:4000/health
+```
+Should return: `{ "status": "ok" }`
