@@ -3,7 +3,7 @@
 A full-stack developer networking app — think mini LinkedIn for engineers. Built for the Abbey Mortgage Bank FullStack Engineer Challenge.
 
 **GitHub Repo:** https://github.com/emmycode7458/devconnect
-**Demo Video:** _[paste your video link here]_
+**Demo Video:** https://drive.google.com/drive/folders/1NrcwGu6KuTIkcpVjS6bGnXEIo47obpHe?usp=sharing
 
 ---
 
