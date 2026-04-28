@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "DevConnect",
+    "slug": "devconnect",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "devconnect",
+    "userInterfaceStyle": "dark",
+    "assetBundlePatterns": ["**/*"],
+    "ios": { "supportsTablet": true },
+    "android": { "adaptiveIcon": { "backgroundColor": "#09090b" } },
+    "plugins": ["expo-router"]
+  }
+}
